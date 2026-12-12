@@ -1,7 +1,7 @@
 name: Devocional Diario Telegram
 on:
   schedule:
-    - cron: '0 12 * * *' # Todos los dias a las 7:00 AM hora Lima/Peru (12:00 UTC)
+    - cron: '0 14 * * *' # Todos los dias a las 7:00 AM hora Lima/Peru (12:00 UTC)
   workflow_dispatch:
 
 jobs:
