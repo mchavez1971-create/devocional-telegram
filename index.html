@@ -55,8 +55,7 @@ function guardarNota() { localStorage.setItem('nota_dia_' + actual, document.get
 function compartirWA() {
   const x = datos.find(i => i.Dia_Correlativo == actual);
   const txt = '*UN MINUTO CON DIOS - D\u00eda ' + x.Dia_Correlativo + '*\n*' + x.Titulo + '*\n\n\ud83d\udcd6 _' + x.Texto_Biblico + '_\n\n\ud83d\udca1 *Reflexi\u00f3n:* ' + x.Reflexion_Teologica + '\n\n\ud83d\udee0 *Aplicaci\u00f3n:* ' + x.Aplicacion_Practica + '\n\n\ud83d\ude4f *Oraci\u00f3n:* ' + x.Oracion + '\n\n\ud83d\udcf2 *Lee m\u00e1s d\u00edas aqu\u00ed:* ' + window.location.href;
-  const base = 'https://' + 'api.' + 'whatsapp.com' + '/send?text=';
-  window.open(base + encodeURIComponent(txt), '_blank');
+  window.open('https://api.whatsapp.com/send?text=' + encodeURIComponent(txt), '_blank');
 }
 </script>
 </body>
