@@ -1,0 +1,19 @@
+name: Devocional Diario Telegram
+on:
+  schedule:
+    - cron: '0 12 * * *' # Todos los dias a las 7:00 AM hora Lima/Peru (12:00 UTC)
+  workflow_dispatch:
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Publicar devocional
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+        run: python enviar_telegram.py
