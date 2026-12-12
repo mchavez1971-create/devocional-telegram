@@ -14,7 +14,6 @@ texto = (
     f"\U0001F4A1 <b>Reflexi\u00f3n:</b> {x['Reflexion_Teologica']}\n\n"
     f"\U0001F6E0 <b>Aplicaci\u00f3n:</b> {x['Aplicacion_Practica']}\n\n"
     f"\U0001F64F <b>Oraci\u00f3n:</b> <i>{x['Oracion']}</i>\n\n"
-    f"\U0001F64F <b>Oraci\u00f3n:</b> <i>{x['Oracion']}</i>\n\n"
     f"\U0001F4F2 <b>Lee y guarda tus notas aqu\u00ed:</b> https://vercel.app"
 )
 
