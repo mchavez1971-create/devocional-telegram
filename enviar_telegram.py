@@ -13,8 +13,11 @@ texto = (
     f"\U0001F4D6 <i>{x['Texto_Biblico']}</i>\n\n"
     f"\U0001F4A1 <b>Reflexi\u00f3n:</b> {x['Reflexion_Teologica']}\n\n"
     f"\U0001F6E0 <b>Aplicaci\u00f3n:</b> {x['Aplicacion_Practica']}\n\n"
-    f"\U0001F64F <b>Oraci\u00f3n:</b> <i>{x['Oracion']}</i>"
+    f"\U0001F64F <b>Oraci\u00f3n:</b> <i>{x['Oracion']}</i>\n\n"
+    f"\U0001F64F <b>Oraci\u00f3n:</b> <i>{x['Oracion']}</i>\n\n"
+    f"\U0001F4F2 <b>Lee y guarda tus notas aqu\u00ed:</b> https://vercel.app"
 )
+
 
 url = f"https://api.telegram.org/bot{TOKEN}/sendMessage"
 data = urllib.parse.urlencode({"chat_id": CHAT_ID, "text": texto, "parse_mode": "HTML"}).encode()
